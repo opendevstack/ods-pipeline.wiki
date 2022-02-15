@@ -2,7 +2,7 @@
 
 ## Usage questions
 
-### Where can I find templates?
+### Where can I find templates (formerly Quickstarters)?
 
 Have a look at https://github.com/opendevstack/ods-pipeline/tree/master/test/testdata/workspaces - there you can get inspired how to set up things for a certain technology
 
