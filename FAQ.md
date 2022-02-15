@@ -1,3 +1,5 @@
+One can find [origin FAQ entries](https://github.com/opendevstack/ods-pipeline/labels/FAQ%20needed) detected via issue label `FAQ needed`.
+
 # Usage questions
 
 ## Where can I find templates (formerly Quickstarters)?
