@@ -4,7 +4,7 @@
 
 ### Where can I find templates (formerly Quickstarters)?
 
-Have a look at https://github.com/opendevstack/ods-pipeline/tree/master/test/testdata/workspaces - there you can get inspired how to set up things for a certain technology
+Have a look at https://github.com/opendevstack/ods-pipeline/tree/master/test/testdata/workspaces - there you can get inspired how to set up a project for a certain technology (like go, TypeScript, ...)
 
 ## Local setup questions
 
