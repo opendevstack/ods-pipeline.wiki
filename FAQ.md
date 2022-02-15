@@ -2,9 +2,9 @@
 
 ## Usage questions
 
-### Where can I find templates
+### Where can I find templates?
 
-Have a look at https://github.com/opendevstack/ods-pipeline/tree/master/test/testdata/workspaces - there you can get inspired how to set up thinsg for a certain technology
+Have a look at https://github.com/opendevstack/ods-pipeline/tree/master/test/testdata/workspaces - there you can get inspired how to set up things for a certain technology
 
 ## Local setup questions
 
