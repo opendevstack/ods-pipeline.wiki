@@ -4,6 +4,10 @@
 
 Have a look at https://github.com/opendevstack/ods-pipeline/tree/master/test/testdata/workspaces - there you can get inspired how to set up a project for a certain technology (like Go, TypeScript, ...)
 
+## How do I create an Helm chart?
+
+It is recommended to start with the [sample chart provided in this repository](https://github.com/opendevstack/ods-pipeline/tree/sample-helm-chart). If you are migrating an existing component which controls resources via Tailor, please see the[ODS Quickstarter Migration Guide](https://github.com/opendevstack/tailor/wiki/Migrating-from-Tailor-to-Helm#ods-quickstarter-migration) of Tailor as well.
+
 # Local setup questions
 
 ## What tools do I need on my computer?
