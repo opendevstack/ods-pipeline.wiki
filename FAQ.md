@@ -35,3 +35,9 @@ It is recommended to start with the [sample chart provided in this repository](h
 
 - `diff` (install by running `helm plugin install diff`)
 - `secrets` (install by running `helm plugin install secrets`)
+
+# Testing
+
+## When I run `make ` I get permission denied errors, how can I fix this?
+
+The problem most likely has to do with the Go module cache at `test/testdata/workspaces/workspace-*/.ods-cache/deps/gomod`. Normally, the tests should clean up the Go module cache automatically. If this is not done for whatever reason, you can clean it yourself like this: `bash -c 'GOMODCACHE="test/testdata/workspaces/workspace-1357031317/.ods-cache/deps/gomod" go clean -modcache'`.
