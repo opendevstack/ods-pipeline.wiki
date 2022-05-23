@@ -18,6 +18,10 @@ Have a look at https://github.com/opendevstack/ods-pipeline/tree/master/test/tes
 
 It is recommended to start with the [sample chart provided in this repository](https://github.com/opendevstack/ods-pipeline/tree/sample-helm-chart). If you are migrating an existing component which controls resources via Tailor, please see the [ODS Quickstarter Migration Guide](https://github.com/opendevstack/tailor/wiki/Migrating-from-Tailor-to-Helm#ods-quickstarter-migration) of Tailor as well.
 
+## How can I setup MS Teams notifications?
+
+The `values.yaml` file contains an example of MS Teams notification. Simply set `enabled` to `true`. The only thing left is entering the URL you want to post to. For this, you need to add an "Incoming Webhook" connector to the channel which you want to send notifications into. Once you added the connector, you need to click "Configure" and enter a name of your choice (e.g. "ODS Pipeline"). The next screen shows the URL for the webhook, which is the URL you need to enter in the `values.yaml` file.
+
 # Local setup questions
 
 ## What tools do I need on my computer?
