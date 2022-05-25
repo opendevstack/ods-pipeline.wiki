@@ -14,6 +14,8 @@ In essence, ODS pipeline is an alternative CI/CD approach to Jenkins, therefore 
 
 Have a look at https://github.com/opendevstack/ods-pipeline/tree/master/test/testdata/workspaces - there you can get inspired how to set up a project for a certain technology (like Go, TypeScript, ...)
 
+Further, check out the branches in https://github.com/BIX-Digital/ods-pipeline-examples, they contains ready-to-use examples that you can download.
+
 ## How do I create an Helm chart?
 
 It is recommended to start with the [sample chart provided in this repository](https://github.com/opendevstack/ods-pipeline/tree/sample-helm-chart). If you are migrating an existing component which controls resources via Tailor, please see the [ODS Quickstarter Migration Guide](https://github.com/opendevstack/tailor/wiki/Migrating-from-Tailor-to-Helm#ods-quickstarter-migration) of Tailor as well.
