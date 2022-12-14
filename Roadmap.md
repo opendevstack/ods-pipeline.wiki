@@ -11,7 +11,7 @@ This is a WIP roadmap. Things are subject to change but give an indications wher
 
 ## 0.10.0 - release mid 2023
 
-* Remove tasks from Helm chart, and provide instead via Git/ArtifactHub -> installation gets simpler (back to single Helm chart), and pipeline runs simply use prebuilt tasks
+* Remove tasks from Helm chart, and provide instead via Git/ArtifactHub -> installation gets simpler ("back" to single Helm chart), and pipeline runs simply use prebuilt tasks
 * Build/Package/Deploy tasks are extracted into separate repositories (catalogs) and can be versioned independently
 * "ODS Pipeline v1 spec": Specification of a contract that tasks in other repositories can work against
 * Potentially moving from file-based ODS Context to object param
