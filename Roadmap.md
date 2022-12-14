@@ -7,11 +7,11 @@ This is a WIP roadmap. Things are subject to change but give an indications wher
 
 ## 0.9.0 - release early 2023
 
-* Remove wrapper images -> installation gets simpler, and tasks simply use prebuilt images from GHCR.
+* Remove wrapper images -> installation and update gets even simpler, and tasks simply use prebuilt images from GHCR.
 
 ## 0.10.0 - release mid 2023
 
-* Remove tasks from Helm chart, and provide instead via Git/ArtifactHub -> installation gets simpler ("back" to single Helm chart), and pipeline runs simply use prebuilt tasks
+* Remove tasks from Helm chart, and provide instead via Git/ArtifactHub -> installation and update gets even simpler ("back" to single Helm chart), and pipeline runs simply use prebuilt tasks
 * Build/Package/Deploy tasks are extracted into separate repositories (catalogs) and can be versioned independently
 * Potentially moving from file-based ODS Context to object param
 * "ODS Pipeline v1 spec": Specification of a contract that tasks in other repositories can work against
