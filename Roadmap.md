@@ -1,4 +1,4 @@
-This is a WIP roadmap. Things are subject to change but give an indications where everything is heading. The included items are only the headline changes and do not include smaller improvements.
+This is a WIP roadmap only meant to give an indication where everything is heading. The included items are only the headline changes and do not include smaller improvements.
 
 ## 0.8.0 - release end of 2022
 
