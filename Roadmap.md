@@ -3,7 +3,7 @@ This is a WIP roadmap only meant to give an indication where everything is headi
 ## 0.8.0 - release end of 2022
 
 * Simplify Installation (no secrets encryption/storage, shortened required values)
-* Add Trivy (SBOM, license checking, vulnerability scanning without Aqua)
+* Add Trivy (SBOM, license checking, and allowing vulnerability scanning without Aqua)
 
 ## 0.9.0 - release early 2023
 
