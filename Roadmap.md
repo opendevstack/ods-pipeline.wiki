@@ -1,0 +1,21 @@
+This is a WIP roadmap. Things are subject to change but give an indications where everything is heading. The included items are only the headline changes and do not include smaller improvements.
+
+## 0.8.0 - release end of 2022
+
+* Simplify Installation
+* Add Trivy (SBOM, license checking, vulnerability scanning without Aqua)
+
+## 0.9.0 - release early 2023
+
+* Remove wrapper images -> installation gets simpler, and tasks simply use prebuilt images from GHCR.
+
+## 0.10.0 - release mid 2023
+
+* Remove tasks from Helm chart, and provide instead via Git/ArtifactHub -> installation gets simpler (back to single Helm chart), and pipeline runs simply use prebuilt tasks
+* Build/Package/Deploy tasks are extracted into separate repositories (catalogs) and can be versioned independently
+* "ODS Pipeline v1 spec": Specification of a contract that tasks in other repositories can work against
+* Potentially moving from file-based ODS Context to object param
+
+## 1.0.0 - release end 2023
+
+* Basically 0.10.0 with cleanup
