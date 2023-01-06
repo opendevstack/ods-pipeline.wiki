@@ -4,6 +4,7 @@ This is a WIP roadmap only meant to give an indication where everything is headi
 
 * Simplify Installation (no secrets encryption/storage, shortened required values)
 * Add Trivy (SBOM generation)
+* Node 18
 
 ## 0.9.0 - release early 2023
 
