@@ -1,13 +1,14 @@
 This is a WIP roadmap only meant to give an indication where everything is heading. The included items are only the headline changes and do not include smaller improvements.
 
-## 0.8.0 - release end of 2022
+## 0.8.0 - January 2022
 
 * Simplify Installation (no secrets encryption/storage, shortened required values)
-* Add Trivy (SBOM, license checking, and allowing vulnerability scanning without Aqua)
+* Add Trivy (SBOM generation)
 
 ## 0.9.0 - release early 2023
 
 * Remove wrapper images -> installation and update gets even simpler, and tasks simply use prebuilt images from GHCR.
+* Use Trivy for license checking, and potentially allow vulnerability scanning without Aqua
 
 ## 0.10.0 - release mid 2023
 
