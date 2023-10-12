@@ -10,6 +10,10 @@ In essence, ODS pipeline is an alternative CI/CD approach to Jenkins, therefore 
 
 # Usage questions
 
+## How can I see pipeline run logs with timestamps?
+
+To debug pipeline run times, it may be beneficial to see the log together with a timestamp for each line. This is possible via the `tkn` CLI, for example: `tkn -n <namespace> pipelinerun logs <pipelinerun-name> --timestamps` 
+
 ## Where can I find templates (formerly Quickstarters)?
 
 Have a look at https://github.com/opendevstack/ods-pipeline/tree/master/test/testdata/workspaces - there you can get inspired how to set up a project for a certain technology (like Go, TypeScript, ...)
