@@ -40,3 +40,11 @@ After all images have been created, run the install script like this:
 curl -fsSL https://raw.githubusercontent.com/opendevstack/ods-pipeline/feature/some-new-functionality/deploy/install.sh | bash -s -- -n=foo-cd \
   --set imageRepository=image-registry.openshift-image-registry.svc:5000/foo-cd,imageTag=latest
 ```
+
+Note: if there are changes to the Helm chart or the install script, you'll need to actually clone the `ods-pipeline` repository, change into the `deploy` directory, and then run:
+
+```
+./install.sh -n=foo-cd \
+  --local-chart \
+  --set imageRepository=image-registry.openshift-image-registry.svc:5000/foo-cd,imageTag=latest
+```
