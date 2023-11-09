@@ -41,3 +41,5 @@ After all images have been created, run the install script from the `deploy` dir
   --local-chart \
   --set imageRepository=image-registry.openshift-image-registry.svc:5000/foo-cd,imageTag=latest
 ```
+
+Note: if ODS Pipeline has not been installed prior, you'll need to create a `values.yaml` file before running this, as explained in the normal installation guide.
