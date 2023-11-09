@@ -2,7 +2,7 @@ For the remainder of this guide, we'll assume the branch you want to try out is 
 
 Create a `BuildConfig` resource for every image you need to build, that is `start`, `finish` and `pipeline-manager`.
 
-Example configuration:
+Example configuration for `start`:
 
 ```
 kind: BuildConfig
@@ -37,5 +37,6 @@ Also, for each build config, create an `ImageStream` with corresponding name (fo
 After all images have been created, run the install script like this:
 
 ```
-curl -fsSL https://raw.githubusercontent.com/opendevstack/ods-pipeline/feature/some-new-functionality/deploy/install.sh | bash -s -- -n=foo-cd --set imageRepository=image-registry.openshift-image-registry.svc:5000/foo-cd,imageTag=latest
+curl -fsSL https://raw.githubusercontent.com/opendevstack/ods-pipeline/feature/some-new-functionality/deploy/install.sh | bash -s -- -n=foo-cd \
+  --set imageRepository=image-registry.openshift-image-registry.svc:5000/foo-cd,imageTag=latest
 ```
